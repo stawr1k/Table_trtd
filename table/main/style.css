@@ -1,0 +1,1719 @@
+.qwe{
+    height: 1080px;
+    width: 1920px;
+    display: flex;
+    align-items: center;
+}
+td{
+    width: 50px;
+    height: 30px;
+}
+table, tr, td{
+    border:solid 2px black;
+}
+p{
+    width: fit-content;
+    height: fit-content;
+    margin: 0 auto;
+    text-align: center;
+}
+@keyframes green {
+    from{
+    margin-bottom: 0px;
+    }
+    50%{
+   margin-bottom: 12px;
+    }
+    to{
+       margin-bottom: 0px; 
+       background-color: #0aac2d;
+    }
+}
+
+@keyframes text {
+     from{
+    margin-bottom: 0px;
+    }
+    50%{
+   margin-bottom: 12px;
+    }
+    to{
+       margin-bottom: 0px; 
+    }
+}
+.green1 {
+    animation: 1.1s ease;
+    animation-name: green;
+}
+.text1 {
+    animation: 1.1s ease;
+    animation-name: text;
+}
+
+.green3 {
+    animation: 1.2s ease;
+    animation-name: green;
+}
+.text3{
+    animation: 1.2s ease;
+    animation-name: text;
+}
+
+.green5 {
+    animation: 1.3s ease;
+    animation-name: green;
+}
+.text5{
+    animation: 1.3s ease;
+    animation-name: text;
+}
+
+.green7 {
+    animation: 1.4s ease;
+    animation-name: green;
+}
+.text7 {
+    animation: 1.4s ease;
+    animation-name: text;
+}
+
+.green9 {
+    animation: 1.5s ease;
+    animation-name: green;
+}
+.text9 {
+    animation: 1.5s ease;
+    animation-name: text;
+}
+
+.green11 {
+    animation: 1.6s ease;
+    animation-name: green;
+}
+.text11{
+    animation: 1.6s ease;
+    animation-name: text;
+}
+
+.green13 {
+    animation: 1.7s ease;
+    animation-name: green;
+}
+.text13 {
+    animation: 1.7s ease;
+    animation-name: text;
+}
+
+.green15 {
+    animation: 1.8s ease;
+    animation-name: green;
+}
+.text15 {
+    animation: 1.8s ease;
+    animation-name: text;
+}
+
+.green17 {
+    animation: 1.9s ease;
+    animation-name: green;
+}
+.text17{
+    animation: 1.9s ease;
+    animation-name: text;
+}
+
+.green19 {
+    animation: 2s ease;
+    animation-name: green;
+}
+.text19 {
+    animation: 2s ease;
+    animation-name: text;
+}
+
+.green2 {
+    animation: 2.1s ease;
+    animation-name: green;
+}
+.text2 {
+    animation: 2.1s ease;
+    animation-name: text;
+}
+.green4 {
+    animation: 2.2s ease;
+    animation-name: green;
+}
+.text4 {
+    animation: 2.2s ease;
+    animation-name: text;
+}
+.green6 {
+    animation: 2.3s ease;
+    animation-name: green;
+}
+.text6 {
+    animation: 2.3s ease;
+    animation-name: text;
+}
+.green8 {
+    animation: 2.4s ease;
+    animation-name: green;
+}
+.text8 {
+    animation: 2.4s ease;
+    animation-name: text;
+}
+.green10 {
+    animation: 2.5s ease;
+    animation-name: green;
+}
+.text10 {
+    animation: 2.5s ease;
+    animation-name: text;
+}
+.green12 {
+    animation: 2.6s ease;
+    animation-name: green;
+}
+.text12 {
+    animation: 2.6s ease;
+    animation-name: text;
+}
+.green14 {
+    animation: 2.7s ease;
+    animation-name: green;
+}
+.text14 {
+    animation: 2.7s ease;
+    animation-name: text;
+}
+.green16 {
+    animation: 2.8s ease;
+    animation-name: green;
+}
+.text16 {
+    animation: 2.8s ease;
+    animation-name: text;
+}
+.green18 {
+    animation: 2.9s ease;
+    animation-name: green;
+}
+.text18 {
+    animation: 2.9s ease;
+    animation-name: text;
+}
+.green20 {
+    animation: 3s ease;
+    animation-name: green;
+}
+.text20 {
+    animation: 3s ease;
+    animation-name: text;
+}
+
+.green1_1 {
+    animation: 3.1s ease;
+    animation-name: green;
+}
+.text1_1 {
+    animation: 3.1s ease;
+    animation-name: text;
+}
+.green3_3 {
+    animation: 3.2s ease;
+    animation-name: green;
+}
+.text3_3 {
+    animation: 3.2s ease;
+    animation-name: text;
+}
+.green5_5 {
+    animation: 3.3s ease;
+    animation-name: green;
+}
+.text5_5 {
+    animation: 3.3s ease;
+    animation-name: text;
+}
+.green7_7 {
+    animation: 3.4s ease;
+    animation-name: green;
+}
+.text7_7 {
+    animation: 3.4s ease;
+    animation-name: text;
+}
+.green9_9 {
+    animation: 3.5s ease;
+    animation-name: green;
+}
+.text9_9 {
+    animation: 3.5s ease;
+    animation-name: text;
+}
+.green11_11 {
+    animation: 3.6s ease;
+    animation-name: green;
+}
+.text11_11 {
+    animation: 3.6s ease;
+    animation-name: text;
+}
+.green13_13 {
+    animation: 3.7s ease;
+    animation-name: green;
+}
+.text13_13 {
+    animation: 3.7s ease;
+    animation-name: text;
+}
+
+.green15_15 {
+    animation: 3.8s ease;
+    animation-name: green;
+}
+.text15_15 {
+    animation: 3.8s ease;
+    animation-name: text;
+}
+.green17_17 {
+    animation: 3.9s ease;
+    animation-name: green;
+}
+.text17_17 {
+    animation: 3.9s ease;
+    animation-name: text;
+}
+
+.green19_19 {
+    animation: 4s ease;
+    animation-name: green;
+}
+.text19_19 {
+    animation: 4s ease;
+    animation-name: text;
+}
+
+.green2_2 {
+    animation: 4.1s ease;
+    animation-name: green;
+}
+.text2_2 {
+    animation: 4.1s ease;
+    animation-name: text;
+}
+.green4_4 {
+    animation: 4.2s ease;
+    animation-name: green;
+}
+.text4_4 {
+    animation: 4.2s ease;
+    animation-name: text;
+}
+.green6_6 {
+    animation: 4.3s ease;
+    animation-name: green;
+}
+.text6_6 {
+    animation: 4.3s ease;
+    animation-name: text;
+}
+.green8_8 {
+    animation: 4.4s ease;
+    animation-name: green;
+}
+.text8_8 {
+    animation: 4.4s ease;
+    animation-name: text;
+}
+.green10_10 {
+    animation: 4.5s ease;
+    animation-name: green;
+}
+.text10_10 {
+    animation: 4.5s ease;
+    animation-name: text;
+}
+.green12_12 {
+    animation: 4.6s ease;
+    animation-name: green;
+}
+.text12_12 {
+    animation: 4.6s ease;
+    animation-name: text;
+}
+.green14_14 {
+    animation: 4.7s ease;
+    animation-name: green;
+}
+.text14_14 {
+    animation: 4.7s ease;
+    animation-name: text;
+}
+.green16_16 {
+    animation: 4.8s ease;
+    animation-name: green;
+}
+.text16_16 {
+    animation: 4.8s ease;
+    animation-name: text;
+}
+.green18_18 {
+    animation: 4.9s ease;
+    animation-name: green;
+}
+.text18_18 {
+    animation: 4.9s ease;
+    animation-name: text;
+}
+.green20_20 {
+    animation: 5s ease;
+    animation-name: green;
+}
+.text20_20 {
+    animation: 5s ease;
+    animation-name: text;
+}
+.green1_1_1 {
+    animation: 5.1s ease;
+    animation-name: green;
+}
+.text1_1_1 {
+    animation: 5.1s ease;
+    animation-name: text;
+}
+.green3_3_3 {
+    animation: 5.2s ease;
+    animation-name: green;
+}
+.text3_3_3 {
+    animation: 5.2s ease;
+    animation-name: text;
+}
+.green5_5_5 {
+    animation: 5.3s ease;
+    animation-name: green;
+}
+.text5_5_5 {
+    animation: 5.3s ease;
+    animation-name: text;
+}
+.green7_7_7 {
+    animation: 5.4s ease;
+    animation-name: green;
+}
+.text7_7_7 {
+    animation: 5.4s ease;
+    animation-name: text;
+}
+.green9_9_9 {
+    animation: 5.5s ease;
+    animation-name: green;
+}
+.text9_9_9 {
+    animation: 5.5s ease;
+    animation-name: text;
+}
+.green11_11_11 {
+    animation: 5.6s ease;
+    animation-name: green;
+}
+.text11_11_11 {
+    animation: 5.6s ease;
+    animation-name: text;
+}
+.green13_13_13 {
+    animation: 5.7s ease;
+    animation-name: green;
+}
+.text13_13_13 {
+    animation: 5.7s ease;
+    animation-name: text;
+}
+
+.green15_15_15 {
+    animation: 5.8s ease;
+    animation-name: green;
+}
+.text15_15_15 {
+    animation: 5.8s ease;
+    animation-name: text;
+}
+.green17_17_17 {
+    animation: 5.9s ease;
+    animation-name: green;
+}
+.text17_17_17 {
+    animation: 5.9s ease;
+    animation-name: text;
+}
+
+.green19_19_19 {
+    animation: 6s ease;
+    animation-name: green;
+}
+.text19_19_19 {
+    animation: 6s ease;
+    animation-name: text;
+}
+
+.green222 {
+    animation: 6.1s ease;
+    animation-name: green;
+}
+.text222 {
+    animation: 6.1s ease;
+    animation-name: text;
+}
+.green422 {
+    animation: 6.2s ease;
+    animation-name: green;
+}
+.text422 {
+    animation: 6.2s ease;
+    animation-name: text;
+}
+.green622 {
+    animation: 6.3s ease;
+    animation-name: green;
+}
+.text622 {
+    animation: 6.3s ease;
+    animation-name: text;
+}
+.green822 {
+    animation: 6.4s ease;
+    animation-name: green;
+}
+.text822 {
+    animation: 6.4s ease;
+    animation-name: text;
+}
+.green1022 {
+    animation: 6.5s ease;
+    animation-name: green;
+}
+.text1022 {
+    animation: 6.5s ease;
+    animation-name: text;
+}
+.green1222 {
+    animation: 6.6s ease;
+    animation-name: green;
+}
+.text1222 {
+    animation: 6.6s ease;
+    animation-name: text;
+}
+.green1422 {
+    animation: 6.7s ease;
+    animation-name: green;
+}
+.text1422 {
+    animation: 6.7s ease;
+    animation-name: text;
+}
+.green1622 {
+    animation: 6.8s ease;
+    animation-name: green;
+}
+.text1622 {
+    animation: 6.8s ease;
+    animation-name: text;
+}
+.green1822 {
+    animation: 6.9s ease;
+    animation-name: green;
+}
+.text1822 {
+    animation: 6.9s ease;
+    animation-name: text;
+}
+.green2022 {
+    animation: 7s ease;
+    animation-name: green;
+}
+.text2022 {
+    animation: 7s ease;
+    animation-name: text;
+}
+.green111 {
+    animation: 7.1s ease;
+    animation-name: green;
+}
+.text111 {
+    animation: 7.1s ease;
+    animation-name: text;
+}
+
+.green311 {
+    animation: 7.2s ease;
+    animation-name: green;
+}
+.text311{
+    animation: 7.2s ease;
+    animation-name: text;
+}
+
+.green511 {
+    animation: 7.3s ease;
+    animation-name: green;
+}
+.text511{
+    animation: 7.3s ease;
+    animation-name: text;
+}
+
+.green711 {
+    animation: 7.4s ease;
+    animation-name: green;
+}
+.text711 {
+    animation: 7.4s ease;
+    animation-name: text;
+}
+
+.green911 {
+    animation: 7.5s ease;
+    animation-name: green;
+}
+.text911 {
+    animation: 7.5s ease;
+    animation-name: text;
+}
+
+.green1111q {
+    animation: 7.6s ease;
+    animation-name: green;
+}
+.text1111q {
+    animation: 7.6s ease;
+    animation-name: text;
+}
+
+.green1311 {
+    animation: 7.7s ease;
+    animation-name: green;
+}
+.text1311 {
+    animation: 7.7s ease;
+    animation-name: text;
+}
+
+.green1511 {
+    animation: 7.8s ease;
+    animation-name: green;
+}
+.text1511 {
+    animation: 7.8s ease;
+    animation-name: text;
+}
+
+.green1711 {
+    animation: 7.9s ease;
+    animation-name: green;
+}
+.text1711{
+    animation: 7.9s ease;
+    animation-name: text;
+}
+
+.green1911 {
+    animation: 8s ease;
+    animation-name: green;
+}
+.text1911 {
+    animation: 8s ease;
+    animation-name: text;
+}
+.green2222 {
+    animation: 8.1s ease;
+    animation-name: green;
+}
+.text2222 {
+    animation: 8.1s ease;
+    animation-name: text;
+}
+.green4222 {
+    animation: 8.2s ease;
+    animation-name: green;
+}
+.text4222 {
+    animation: 8.2s ease;
+    animation-name: text;
+}
+.green6222 {
+    animation: 8.3s ease;
+    animation-name: green;
+}
+.text6222 {
+    animation: 8.3s ease;
+    animation-name: text;
+}
+.green8222 {
+    animation: 8.4s ease;
+    animation-name: green;
+}
+.text8222 {
+    animation: 8.4s ease;
+    animation-name: text;
+}
+.green10222 {
+    animation: 8.5s ease;
+    animation-name: green;
+}
+.text10222 {
+    animation: 8.5s ease;
+    animation-name: text;
+}
+.green12222 {
+    animation: 8.6s ease;
+    animation-name: green;
+}
+.text12222 {
+    animation: 8.6s ease;
+    animation-name: text;
+}
+.green14222 {
+    animation: 8.7s ease;
+    animation-name: green;
+}
+.text14222 {
+    animation: 8.7s ease;
+    animation-name: text;
+}
+.green16222 {
+    animation: 8.8s ease;
+    animation-name: green;
+}
+.text16222 {
+    animation: 8.8s ease;
+    animation-name: text;
+}
+.green18222 {
+    animation: 8.9s ease;
+    animation-name: green;
+}
+.text18222 {
+    animation: 8.9s ease;
+    animation-name: text;
+}
+.green20222 {
+    animation: 9s ease;
+    animation-name: green;
+}
+.text20222{
+    animation: 9s ease;
+    animation-name: text;
+}
+.green1111 {
+    animation: 9.1s ease;
+    animation-name: green;
+}
+.text1111 {
+    animation: 9.1s ease;
+    animation-name: text;
+}
+
+.green3111 {
+    animation: 9.2s ease;
+    animation-name: green;
+}
+.text3111{
+    animation: 9.2s ease;
+    animation-name: text;
+}
+
+.green5111 {
+    animation: 9.3s ease;
+    animation-name: green;
+}
+.text5111{
+    animation: 9.3s ease;
+    animation-name: text;
+}
+
+.green7111 {
+    animation: 9.4s ease;
+    animation-name: green;
+}
+.text7111 {
+    animation: 9.4s ease;
+    animation-name: text;
+}
+
+.green9111 {
+    animation: 9.5s ease;
+    animation-name: green;
+}
+.text9111 {
+    animation: 9.5s ease;
+    animation-name: text;
+}
+
+.green11111w {
+    animation: 9.6s ease;
+    animation-name: green;
+}
+.text11111w {
+    animation: 9.6s ease;
+    animation-name: text;
+}
+
+.green13111 {
+    animation: 9.7s ease;
+    animation-name: green;
+}
+.text13111 {
+    animation: 9.7s ease;
+    animation-name: text;
+}
+
+.green15111 {
+    animation: 9.8s ease;
+    animation-name: green;
+}
+.text15111 {
+    animation: 9.8s ease;
+    animation-name: text;
+}
+
+.green17111 {
+    animation: 9.9s ease;
+    animation-name: green;
+}
+.text17111{
+    animation: 9.9s ease;
+    animation-name: text;
+}
+
+.green19111 {
+    animation: 10s ease;
+    animation-name: green;
+}
+.text19111 {
+    animation: 10s ease;
+    animation-name: text;
+}
+.green22222 {
+    animation: 10.1s ease;
+    animation-name: green;
+}
+.text22222 {
+    animation: 10.1s ease;
+    animation-name: text;
+}
+.green42222 {
+    animation: 10.2s ease;
+    animation-name: green;
+}
+.text42222 {
+    animation: 10.2s ease;
+    animation-name: text;
+}
+.green62222 {
+    animation: 10.3s ease;
+    animation-name: green;
+}
+.text62222 {
+    animation: 10.3s ease;
+    animation-name: text;
+}
+.green82222 {
+    animation: 10.4s ease;
+    animation-name: green;
+}
+.text82222 {
+    animation: 10.4s ease;
+    animation-name: text;
+}
+.green102222 {
+    animation: 10.5s ease;
+    animation-name: green;
+}
+.text102222 {
+    animation: 10.5s ease;
+    animation-name: text;
+}
+.green122222 {
+    animation: 10.6s ease;
+    animation-name: green;
+}
+.text122222 {
+    animation: 10.6s ease;
+    animation-name: text;
+}
+.green142222 {
+    animation: 10.7s ease;
+    animation-name: green;
+}
+.text142222 {
+    animation: 10.7s ease;
+    animation-name: text;
+}
+.green162222 {
+    animation: 10.8s ease;
+    animation-name: green;
+}
+.text162222 {
+    animation: 10.8s ease;
+    animation-name: text;
+}
+.green182222 {
+    animation: 10.9s ease;
+    animation-name: green;
+}
+.text182222 {
+    animation: 10.9s ease;
+    animation-name: text;
+}
+.green202222 {
+    animation: 11s ease;
+    animation-name: green;
+}
+.text202222{
+    animation: 11s ease;
+    animation-name: text;
+}
+.green11111 {
+    animation: 11.1s ease;
+    animation-name: green;
+}
+.text11111 {
+    animation: 11.1s ease;
+    animation-name: text;
+}
+
+.green31111 {
+    animation: 11.2s ease;
+    animation-name: green;
+}
+.text31111{
+    animation: 11.2s ease;
+    animation-name: text;
+}
+
+.green51111 {
+    animation: 11.3s ease;
+    animation-name: green;
+}
+.text51111{
+    animation: 11.3s ease;
+    animation-name: text;
+}
+
+.green71111 {
+    animation: 11.4s ease;
+    animation-name: green;
+}
+.text71111 {
+    animation: 11.4s ease;
+    animation-name: text;
+}
+
+.green91111 {
+    animation: 11.5s ease;
+    animation-name: green;
+}
+.text91111 {
+    animation: 11.5s ease;
+    animation-name: text;
+}
+
+.green111111q {
+    animation: 11.6s ease;
+    animation-name: green;
+}
+.text111111q{
+    animation: 11.6s ease;
+    animation-name: text;
+}
+
+.green131111 {
+    animation: 11.7s ease;
+    animation-name: green;
+}
+.text131111 {
+    animation: 11.7s ease;
+    animation-name: text;
+}
+
+.green151111 {
+    animation: 11.8s ease;
+    animation-name: green;
+}
+.text151111 {
+    animation: 11.8s ease;
+    animation-name: text;
+}
+
+.green171111 {
+    animation: 11.9s ease;
+    animation-name: green;
+}
+.text171111{
+    animation: 11.9s ease;
+    animation-name: text;
+}
+
+.green191111 {
+    animation: 12s ease;
+    animation-name: green;
+}
+.text191111 {
+    animation: 12s ease;
+    animation-name: text;
+}
+.green222222 {
+    animation: 12.1s ease;
+    animation-name: green;
+}
+.text222222 {
+    animation: 12.1s ease;
+    animation-name: text;
+}
+.green422222 {
+    animation: 12.2s ease;
+    animation-name: green;
+}
+.text422222 {
+    animation: 12.2s ease;
+    animation-name: text;
+}
+.green622222 {
+    animation: 12.3s ease;
+    animation-name: green;
+}
+.text622222 {
+    animation: 12.3s ease;
+    animation-name: text;
+}
+.green822222 {
+    animation: 12.4s ease;
+    animation-name: green;
+}
+.text822222 {
+    animation: 12.4s ease;
+    animation-name: text;
+}
+.green1022222 {
+    animation: 12.5s ease;
+    animation-name: green;
+}
+.text1022222 {
+    animation: 12.5s ease;
+    animation-name: text;
+}
+.green1222222 {
+    animation: 12.6s ease;
+    animation-name: green;
+}
+.text1222222 {
+    animation: 12.6s ease;
+    animation-name: text;
+}
+.green1422222 {
+    animation: 12.7s ease;
+    animation-name: green;
+}
+.text1422222 {
+    animation: 12.7s ease;
+    animation-name: text;
+}
+.green1622222 {
+    animation: 12.8s ease;
+    animation-name: green;
+}
+.text1622222 {
+    animation: 12.8s ease;
+    animation-name: text;
+}
+.green1822222 {
+    animation: 12.9s ease;
+    animation-name: green;
+}
+.text1822222 {
+    animation: 12.9s ease;
+    animation-name: text;
+}
+.green2022222 {
+    animation: 13s ease;
+    animation-name: green;
+}
+.text2022222{
+    animation: 13s ease;
+    animation-name: text;
+}
+.green111111 {
+    animation: 13.1s ease;
+    animation-name: green;
+}
+.text111111 {
+    animation: 13.1s ease;
+    animation-name: text;
+}
+
+.green311111 {
+    animation: 13.2s ease;
+    animation-name: green;
+}
+.text311111 {
+    animation: 13.2s ease;
+    animation-name: text;
+}
+
+.green511111 {
+    animation: 13.3s ease;
+    animation-name: green;
+}
+.text511111 {
+    animation: 13.3s ease;
+    animation-name: text;
+}
+
+.green711111 {
+    animation: 13.4s ease;
+    animation-name: green;
+}
+.text711111 {
+    animation: 13.4s ease;
+    animation-name: text;
+}
+
+.green911111 {
+    animation: 13.5s ease;
+    animation-name: green;
+}
+.text911111 {
+    animation: 13.5s ease;
+    animation-name: text;
+}
+
+.green1111111 {
+    animation: 13.6s ease;
+    animation-name: green;
+}
+.text1111111{
+    animation: 13.6s ease;
+    animation-name: text;
+}
+
+.green1311111 {
+    animation: 13.7s ease;
+    animation-name: green;
+}
+.text1311111 {
+    animation: 13.7s ease;
+    animation-name: text;
+}
+
+.green1511111 {
+    animation: 13.8s ease;
+    animation-name: green;
+}
+.text1511111 {
+    animation: 13.8s ease;
+    animation-name: text;
+}
+
+.green1711111 {
+    animation: 13.9s ease;
+    animation-name: green;
+}
+.text1711111{
+    animation: 13.9s ease;
+    animation-name: text;
+}
+.green1911111 {
+    animation: 14s ease;
+    animation-name: green;
+}
+.text1911111 {
+    animation: 14s ease;
+    animation-name: text;
+}
+.green214 {
+    animation: 14.1s ease;
+    animation-name: green;
+}
+.text214 {
+    animation: 14.1s ease;
+    animation-name: text;
+}
+.green414 {
+    animation: 14.2s ease;
+    animation-name: green;
+}
+.text414 {
+    animation: 14.2s ease;
+    animation-name: text;
+}
+.green614 {
+    animation: 14.3s ease;
+    animation-name: green;
+}
+.text614 {
+    animation: 14.3s ease;
+    animation-name: text;
+}
+.green814 {
+    animation: 14.4s ease;
+    animation-name: green;
+}
+.text814 {
+    animation: 14.4s ease;
+    animation-name: text;
+}
+.green1014 {
+    animation: 14.5s ease;
+    animation-name: green;
+}
+.text1014 {
+    animation: 14.5s ease;
+    animation-name: text;
+}
+.green1214 {
+    animation: 14.6s ease;
+    animation-name: green;
+}
+.text1214 {
+    animation: 14.6s ease;
+    animation-name: text;
+}
+.green1414 {
+    animation: 14.7s ease;
+    animation-name: green;
+}
+.text1414 {
+    animation: 14.7s ease;
+    animation-name: text;
+}
+.green1614 {
+    animation: 14.8s ease;
+    animation-name: green;
+}
+.text1614 {
+    animation: 14.8s ease;
+    animation-name: text;
+}
+.green1814 {
+    animation: 14.9s ease;
+    animation-name: green;
+}
+.text1814 {
+    animation: 14.9s ease;
+    animation-name: text;
+}
+.green2014 {
+    animation: 15s ease;
+    animation-name: green;
+}
+.text2014{
+    animation: 15s ease;
+    animation-name: text;
+}
+.green115 {
+    animation: 15.1s ease;
+    animation-name: green;
+}
+.text115 {
+    animation: 15.1s ease;
+    animation-name: text;
+}
+
+.green315 {
+    animation: 15.2s ease;
+    animation-name: green;
+}
+.text315 {
+    animation: 15.2s ease;
+    animation-name: text;
+}
+
+.green515 {
+    animation: 15.3s ease;
+    animation-name: green;
+}
+.text515 {
+    animation: 15.3s ease;
+    animation-name: text;
+}
+
+.green715 {
+    animation: 15.4s ease;
+    animation-name: green;
+}
+.text715 {
+    animation: 15.4s ease;
+    animation-name: text;
+}
+
+.green915 {
+    animation: 15.5s ease;
+    animation-name: green;
+}
+.text915 {
+    animation: 15.5s ease;
+    animation-name: text;
+}
+
+.green1115 {
+    animation: 15.6s ease;
+    animation-name: green;
+}
+.text1115{
+    animation: 15.6s ease;
+    animation-name: text;
+}
+
+.green1315 {
+    animation: 15.7s ease;
+    animation-name: green;
+}
+.text1315 {
+    animation: 15.7s ease;
+    animation-name: text;
+}
+
+.green1515 {
+    animation: 15.8s ease;
+    animation-name: green;
+}
+.text1515 {
+    animation: 15.8s ease;
+    animation-name: text;
+}
+
+.green1715 {
+    animation: 15.9s ease;
+    animation-name: green;
+}
+.text1715{
+    animation: 15.9s ease;
+    animation-name: text;
+}
+.green1915 {
+    animation: 16s ease;
+    animation-name: green;
+}
+.text1915 {
+    animation: 16s ease;
+    animation-name: text;
+}
+.green216 {
+    animation: 16.1s ease;
+    animation-name: green;
+}
+.text216 {
+    animation: 16.1s ease;
+    animation-name: text;
+}
+.green416 {
+    animation: 16.2s ease;
+    animation-name: green;
+}
+.text416 {
+    animation: 16.2s ease;
+    animation-name: text;
+}
+.green616 {
+    animation: 16.3s ease;
+    animation-name: green;
+}
+.text616 {
+    animation: 16.3s ease;
+    animation-name: text;
+}
+.green816 {
+    animation: 16.4s ease;
+    animation-name: green;
+}
+.text816 {
+    animation: 16.4s ease;
+    animation-name: text;
+}
+.green1016 {
+    animation: 16.5s ease;
+    animation-name: green;
+}
+.text1016 {
+    animation: 16.5s ease;
+    animation-name: text;
+}
+.green1216 {
+    animation: 16.6s ease;
+    animation-name: green;
+}
+.text1216 {
+    animation: 16.6s ease;
+    animation-name: text;
+}
+.green1416 {
+    animation: 16.7s ease;
+    animation-name: green;
+}
+.text1416 {
+    animation: 16.7s ease;
+    animation-name: text;
+}
+.green1616 {
+    animation: 16.8s ease;
+    animation-name: green;
+}
+.text1616 {
+    animation: 16.8s ease;
+    animation-name: text;
+}
+.green1816 {
+    animation: 16.9s ease;
+    animation-name: green;
+}
+.text1816 {
+    animation: 16.9s ease;
+    animation-name: text;
+}
+.green2016 {
+    animation: 17s ease;
+    animation-name: green;
+}
+.text2016{
+    animation: 17s ease;
+    animation-name: text;
+}
+.green117 {
+    animation: 17.1s ease;
+    animation-name: green;
+}
+.text117 {
+    animation: 17.1s ease;
+    animation-name: text;
+}
+
+.green317 {
+    animation: 17.2s ease;
+    animation-name: green;
+}
+.text317 {
+    animation: 17.2s ease;
+    animation-name: text;
+}
+
+.green517 {
+    animation: 17.3s ease;
+    animation-name: green;
+}
+.text517 {
+    animation: 17.3s ease;
+    animation-name: text;
+}
+
+.green717 {
+    animation: 17.4s ease;
+    animation-name: green;
+}
+.text717 {
+    animation: 17.4s ease;
+    animation-name: text;
+}
+
+.green917 {
+    animation: 17.5s ease;
+    animation-name: green;
+}
+.text917 {
+    animation: 17.5s ease;
+    animation-name: text;
+}
+
+.green1117 {
+    animation: 17.6s ease;
+    animation-name: green;
+}
+.text1117{
+    animation: 17.6s ease;
+    animation-name: text;
+}
+
+.green1317 {
+    animation: 17.7s ease;
+    animation-name: green;
+}
+.text1317 {
+    animation: 17.7s ease;
+    animation-name: text;
+}
+
+.green1517 {
+    animation: 17.8s ease;
+    animation-name: green;
+}
+.text1517 {
+    animation: 17.8s ease;
+    animation-name: text;
+}
+
+.green1717 {
+    animation: 17.9s ease;
+    animation-name: green;
+}
+.text1717{
+    animation: 17.9s ease;
+    animation-name: text;
+}
+.green1917 {
+    animation: 18s ease;
+    animation-name: green;
+}
+.text1917 {
+    animation: 18s ease;
+    animation-name: text;
+}
+.green218 {
+    animation: 18.1s ease;
+    animation-name: green;
+}
+.text218 {
+    animation: 18.1s ease;
+    animation-name: text;
+}
+.green418 {
+    animation: 18.2s ease;
+    animation-name: green;
+}
+.text418 {
+    animation: 18.2s ease;
+    animation-name: text;
+}
+.green618 {
+    animation: 18.3s ease;
+    animation-name: green;
+}
+.text618 {
+    animation: 18.3s ease;
+    animation-name: text;
+}
+.green818 {
+    animation: 18.4s ease;
+    animation-name: green;
+}
+.text818 {
+    animation: 18.4s ease;
+    animation-name: text;
+}
+.green1018 {
+    animation: 18.5s ease;
+    animation-name: green;
+}
+.text1018 {
+    animation: 18.5s ease;
+    animation-name: text;
+}
+.green1218 {
+    animation: 18.6s ease;
+    animation-name: green;
+}
+.text1218 {
+    animation: 18.6s ease;
+    animation-name: text;
+}
+.green1418 {
+    animation: 18.7s ease;
+    animation-name: green;
+}
+.text1418 {
+    animation: 18.7s ease;
+    animation-name: text;
+}
+.green1618 {
+    animation: 18.8s ease;
+    animation-name: green;
+}
+.text1618 {
+    animation: 18.8s ease;
+    animation-name: text;
+}
+.green1818 {
+    animation: 18.9s ease;
+    animation-name: green;
+}
+.text1818 {
+    animation: 18.9s ease;
+    animation-name: text;
+}
+.green2018 {
+    animation: 19s ease;
+    animation-name: green;
+}
+.text2018{
+    animation: 19s ease;
+    animation-name: text;
+}
+.green119 {
+    animation: 19.1s ease;
+    animation-name: green;
+}
+.text119 {
+    animation: 19.1s ease;
+    animation-name: text;
+}
+
+.green319 {
+    animation: 19.2s ease;
+    animation-name: green;
+}
+.text319 {
+    animation: 19.2s ease;
+    animation-name: text;
+}
+
+.green519 {
+    animation: 19.3s ease;
+    animation-name: green;
+}
+.text519 {
+    animation: 19.3s ease;
+    animation-name: text;
+}
+
+.green719 {
+    animation: 19.4s ease;
+    animation-name: green;
+}
+.text719 {
+    animation: 19.4s ease;
+    animation-name: text;
+}
+
+.green919 {
+    animation: 19.5s ease;
+    animation-name: green;
+}
+.text919 {
+    animation: 19.5s ease;
+    animation-name: text;
+}
+
+.green1119 {
+    animation: 19.6s ease;
+    animation-name: green;
+}
+.text1119{
+    animation: 19.6s ease;
+    animation-name: text;
+}
+
+.green1319 {
+    animation: 19.7s ease;
+    animation-name: green;
+}
+.text1319 {
+    animation: 19.7s ease;
+    animation-name: text;
+}
+
+.green1519 {
+    animation: 19.8s ease;
+    animation-name: green;
+}
+.text1519 {
+    animation: 19.8s ease;
+    animation-name: text;
+}
+
+.green1719 {
+    animation: 19.9s ease;
+    animation-name: green;
+}
+.text1719{
+    animation: 19.9s ease;
+    animation-name: text;
+}
+.green1919 {
+    animation: 20s ease;
+    animation-name: green;
+}
+.text1919 {
+    animation: 20s ease;
+    animation-name: text;
+}
+.green220 {
+    animation: 20.1s ease;
+    animation-name: green;
+}
+.text220 {
+    animation: 20.1s ease;
+    animation-name: text;
+}
+.green420 {
+    animation: 20.2s ease;
+    animation-name: green;
+}
+.text420 {
+    animation: 20.2s ease;
+    animation-name: text;
+}
+.green620 {
+    animation: 20.3s ease;
+    animation-name: green;
+}
+.text620 {
+    animation: 20.3s ease;
+    animation-name: text;
+}
+.green820 {
+    animation: 20.4s ease;
+    animation-name: green;
+}
+.text820 {
+    animation: 20.4s ease;
+    animation-name: text;
+}
+.green1020 {
+    animation: 20.5s ease;
+    animation-name: green;
+}
+.text1020 {
+    animation: 20.5s ease;
+    animation-name: text;
+}
+.green1220 {
+    animation: 20.6s ease;
+    animation-name: green;
+}
+.text1220 {
+    animation: 20.6s ease;
+    animation-name: text;
+}
+.green1420 {
+    animation: 20.7s ease;
+    animation-name: green;
+}
+.text1420 {
+    animation: 20.7s ease;
+    animation-name: text;
+}
+.green1620 {
+    animation: 20.8s ease;
+    animation-name: green;
+}
+.text1620 {
+    animation: 20.8s ease;
+    animation-name: text;
+}
+.green1820 {
+    animation: 20.9s ease;
+    animation-name: green;
+}
+.text1820 {
+    animation: 20.9s ease;
+    animation-name: text;
+}
+.green2020 {
+    animation: 21s ease;
+    animation-name: green;
+}
+.text2020{
+    animation: 21s ease;
+    animation-name: text;
+}
